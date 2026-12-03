@@ -26,3 +26,5 @@ window.initFunction = async function () {
 ``
 
 There you go!
+
+<img src="assets./test.png" alt="alternatetext">
