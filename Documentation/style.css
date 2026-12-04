@@ -1,0 +1,63 @@
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #000000;
+    color: #cf0b0b;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #cf0b0b;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    font-size: 13px;
+    color: #cf0b0b;
+    transition: 0.2s;
+}
+
+
+
+/* DOCUMENTATION */
+
+.documentation {
+    max-width: 850px;
+    margin: auto;
+    padding: 70px 30px;
+}
+
+
+.documentation p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #793636;
+}
+

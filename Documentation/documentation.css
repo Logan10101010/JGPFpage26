@@ -1,0 +1,26 @@
+.doc-hero { grid-template-columns: 1fr; padding-bottom: 80px; }
+
+.scene-section .section-title .small-heading { margin-bottom: 12px; }
+
+.documentation { max-width: 880px; }
+
+.documentation section {
+    padding-top: 10px;
+    scroll-margin-top: 20px;
+}
+
+.documentation section > .small-heading { margin-bottom: 10px; }
+.documentation section h2 { margin-top: 0; font-size: 30px; letter-spacing: -1px; }
+
+
+
+/* Screenshots */
+.documentation figure { margin: 22px 0 26px; }
+.documentation figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #000000;
+    border-radius: 3px;
+}
+
